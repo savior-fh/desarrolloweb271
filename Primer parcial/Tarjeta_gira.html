@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .tarjeta {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 150px;
+            height: 100px;
+            background: steelblue;
+            color: white;
+        }
+
+        .tarjeta:hover {
+            background: tomato;
+        }
+
+        .tarjeta:hover span {
+            display: none;
+        }
+
+        .tarjeta:hover::after {
+            content: "REVERSO";
+        }
+    </style>
+</head>
+
+<body>
+     
+    <section class="tarjeta"><span>TARJETA</span></section>
+     
+</body>
+
+</html>
