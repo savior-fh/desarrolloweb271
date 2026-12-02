@@ -1,0 +1,62 @@
+<html>
+    <body>
+        <section>
+            <p>Bienvenido a mi sitio</p>
+            <p id="mensaje">Este texto debe cambiar</p>
+            <p>Gracias por visitarnos</p>
+            <script>
+                document.getElementById("mensaje").textContent="TEXTO MODIFICAADO EN JS";
+            </script>
+        </section>
+        <section>
+            <p id="mensaje">Hola</p>
+            <script>
+                document.getElementById("resultado").innerHTML="Bienvenidos";
+            </script>
+        </section>
+        <section>
+            <label for="num1">Numero uno</label>
+            <input type="number" id="num1">
+            <br><br>
+            <label for="num2">Numero dos</label>
+            <input type="number" id="num2">
+            <br><br>
+            <button onclick="suma()">Sumar</button>
+            <button onclick="resta()">Restar</button>
+            <button onclick="multiplica()">Multiplicar</button>
+            <button onclick="divide()">Dividir</button>
+            <p id="resultado"></p>
+            <br><br>
+            <script>
+                function suma() {
+                    let num1=Number(document.getElementById("num1").value);
+                    let num2=Number(document.getElementById("num2").value);
+                    document.getElementById("resultado").textContent="La suma es: " + (num1+num2);
+                }       
+            </script>
+
+            <script>
+                function resta() {
+                    let num1=Number(document.getElementById("num1").value);
+                    let num2=Number(document.getElementById("num2").value);
+                    document.getElementById("resultado").textContent="La resta es: " + (num1-num2);
+                }
+            </script>
+                
+            <script>
+                function multiplica() {
+                    let num1=Number(document.getElementById("num1").value);
+                    let num2=Number(document.getElementById("num2").value);
+                    document.getElementById("resultado").textContent="La multiplicación es: " + (num1*num2);
+                }       
+            </script>
+
+            <script>
+                function divide() {
+                    let num1=Number(document.getElementById("num1").value);
+                    let num2=Number(document.getElementById("num2").value);
+                    document.getElementById("resultado").textContent="La división es: " + (num1/num2);
+                }       
+            </script>
+        </section>
+    </body>

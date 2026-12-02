@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Formulario para cotizar servicios jurídicos del Despacho Jurídico SF.">
+
+    <title>Cotización | Despacho Jurídico SF</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header class="encabezado">
+        <div class="contenedor">
+            <h1>Despacho Jurídico SF</h1>
+            <p>Lic. Salvador Fuentes Hernández</p>
+            <p class="lema">Cotización de servicios jurídicos</p>
+        </div>
+    </header>
+
+    <nav class="menu">
+        
+        <a href="index.html"
+        onclick="if (window.opener) { window.close(); } else { window.location.href = this.href; } return false;">
+        Regresar al inicio
+        </a>
+
+    </nav>
+
+    <main>
+
+        <section class="seccion cotizacion">
+            <div class="contenedor">
+
+                <h2>Solicitud de cotización</h2>
+
+                <p>
+                    Completa el siguiente formulario para conocer
+                    el costo estimado de los servicios jurídicos.
+                </p>
+
+                <form id="formCotizacion" novalidate>
+
+                    <h3>Datos del cliente</h3>
+
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre">
+
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo">
+
+                    <label for="telefono">Teléfono:</label>
+                    <input type="number" id="telefono" name="telefono">
+
+                    <h3>Servicios a cotizar</h3>
+
+                    <!-- Servicio 1 -->
+
+                    <article class="producto">
+                        <h3>Servicio 1</h3>
+
+                        <label for="servicio1">Selecciona el servicio:</label>
+
+                        <select id="servicio1" name="servicio1">
+                            <option value="">Selecciona una opción</option>
+                            <option value="500">Consulta familiar</option>
+                            <option value="600">Consulta civil</option>
+                            <option value="500">Consulta laboral</option>
+                            <option value="800">Consulta penal</option>
+                            <option value="750">Revisión de documentos</option>
+                            <option value="1200">Elaboración de contratos</option>
+                            <option value="1000">Elaboración de convenios</option>
+                            <option value="1500">Asesoría especializada</option>
+                        </select>
+
+                        <label for="descripcion1">Descripción del servicio:</label>
+                        <input type="text" id="descripcion1" disabled>
+
+                        <label for="cantidad1">Cantidad:</label>
+                        <input type="number" id="cantidad1" min="1" value="1" disabled>
+                        <p>Características adicionales:</p>
+
+                        <label>
+                            <input type="checkbox" name="extra1" value="urgente" disabled>
+                            Atención prioritaria
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="extra1" value="documentos" disabled>
+                            Revisión de documentación
+                        </label>
+
+                        <p>Precio unitario: <span id="precio1">$0.00</span></p>
+
+                        <p>Importe: <span id="importe1">$0.00</span></p>
+                    </article>
+
+                    <!-- Servicio 2 -->
+
+                    <article class="producto">
+                        <h3>Servicio 2</h3>
+
+                        <label for="servicio2">Selecciona el servicio:</label>
+
+                        <select id="servicio2" name="servicio2">
+                            <option value="">Selecciona una opción</option>
+                            <option value="500">Consulta familiar</option>
+                            <option value="600">Consulta civil</option>
+                            <option value="500">Consulta laboral</option>
+                            <option value="800">Consulta penal</option>
+                            <option value="750">Revisión de documentos</option>
+                            <option value="1200">Elaboración de contratos</option>
+                            <option value="1000">Elaboración de convenios</option>
+                            <option value="1500">Asesoría especializada</option>
+                        </select>
+
+                        <label for="descripcion2">Descripción del servicio:</label>
+                        <input type="text" id="descripcion2">
+
+                        <label for="cantidad2">Cantidad:</label>
+                        <input type="number" id="cantidad2" min="1" value="1">
+
+                        <p>Características adicionales:</p>
+
+                        <label>
+                            <input type="checkbox" name="extra2" value="urgente">
+                            Atención prioritaria
+                        </label>
+
+                        <label>
+                            <input type="checkbox" name="extra2" value="documentos">
+                            Revisión de documentación
+                        </label>
+
+                        <p>Precio unitario: <span id="precio2">$0.00</span></p>
+
+                        <p>Importe: <span id="importe2">$0.00</span></p>
+                    </article>
+
+                    <h3>Resumen de cotización</h3>
+
+                    <p>
+                        Total de la cotización:
+                        <strong id="total">$0.00</strong>
+                    </p>
+
+                    <div id="errores"></div>
+
+                    <div id="confirmacion"></div>
+
+                    <button type="submit" class="boton">
+                        Enviar cotización
+                    </button>
+
+                    <button type="reset" class="boton">
+                        Limpiar formulario
+                    </button>
+
+                    
+                    <a href="index.html" class="boton"
+                    onclick="if (window.opener) { window.close(); } else { window.location.href = this.href; } return false;">
+                    Cancelar cotización
+                    </a>
+
+
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="pie">
+        <div class="contenedor">
+
+            <img
+                src="imagenes/logo-escuela.jpg"
+                alt="Logotipo de la escuela"
+                class="logo-escuela">
+
+            <p>Despacho Jurídico SF</p>
+            <p>Docente: Ma Angeles Cervantes Ledesma</p>
+            <p>Alumno: Salvador Fuentes Hernández</p>
+            <p>UNIQ - Universidad Internacional de Querétaro</p>
+            <p>&copy; 2026 - Proyecto académico</p>
+        </div>
+    </footer>
+
+    <script src="cotizacion.js"></script>
+
+</body>
+</html>
