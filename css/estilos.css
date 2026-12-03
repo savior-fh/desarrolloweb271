@@ -1,3 +1,22 @@
+/* =========================================================
+   PORTAFOLIO DIGITAL - DESARROLLO WEB BÁSICO
+   Renovación visual conservando la paleta azul original.
+   ========================================================= */
+
+/* PALETA ORIGINAL */
+:root {
+    --azul-marino: #172c46;
+    --azul-medio: #315d91;
+    --azul-titulo: #23476e;
+    --azul-acento: #4285c5;
+    --azul-borde: #dce5ef;
+    --gris-fondo: #f4f6f9;
+    --gris-tarjeta: #f8fafc;
+    --blanco: #ffffff;
+    --texto: #333333;
+    --sombra-suave: 0 4px 14px rgba(23, 44, 70, 0.07);
+    --sombra-elevada: 0 10px 24px rgba(23, 44, 70, 0.13);
+}
 
 /* CONFIGURACIÓN GENERAL */
 * {
@@ -9,46 +28,58 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f6f9;
-    color: #333;
+    background: var(--gris-fondo);
+    color: var(--texto);
     line-height: 1.6;
 }
 
 /* ENCABEZADO */
 header {
-    background: linear-gradient(135deg, #172c46, #315d91);
-    color: white;
+    background: linear-gradient(135deg, var(--azul-marino), var(--azul-medio));
+    color: var(--blanco);
     text-align: center;
-    padding: 45px 20px;
+    padding: 48px 24px;
+    box-shadow: 0 4px 14px rgba(23, 44, 70, 0.12);
 }
 
 .portada h1 {
-    font-size: 38px;
-    margin-bottom: 10px;
+    font-size: clamp(30px, 4vw, 40px);
+    line-height: 1.2;
+    margin-bottom: 12px;
+    letter-spacing: 0.3px;
 }
 
 .portada h2 {
     font-size: 23px;
-    margin-bottom: 15px;
+    margin-bottom: 17px;
+    font-weight: 600;
+}
+
+.portada p {
+    margin: 3px 0;
 }
 
 /* MENÚ LATERAL */
 .menu-lateral {
     position: fixed;
+    z-index: 10;
     top: 0;
     left: 0;
     width: 230px;
     height: 100vh;
-    background-color: #172c46;
-    padding: 25px 15px;
-    color: white;
+    overflow-y: auto;
+    background: var(--azul-marino);
+    padding: 28px 15px;
+    color: var(--blanco);
+    box-shadow: 3px 0 14px rgba(23, 44, 70, 0.10);
 }
 
 .menu-lateral h2 {
     text-align: center;
     margin-bottom: 25px;
     border-bottom: 2px solid #54708f;
-    padding-bottom: 15px;
+    padding-bottom: 16px;
+    font-size: 25px;
 }
 
 .menu-lateral ul {
@@ -56,85 +87,119 @@ header {
 }
 
 .menu-lateral li {
-    margin-bottom: 15px;
+    margin-bottom: 12px;
 }
 
 .menu-lateral a {
     display: block;
-    color: white;
+    color: var(--blanco);
     text-decoration: none;
-    padding: 10px;
-    border-radius: 6px;
-    transition: 0.3s;
+    padding: 12px 11px;
+    border-radius: 8px;
+    transition: background-color 0.25s ease,
+                padding-left 0.25s ease,
+                transform 0.25s ease;
 }
 
 .menu-lateral a:hover {
-    background-color: #315d91;
-    padding-left: 18px;
+    background-color: var(--azul-medio);
+    padding-left: 17px;
+    transform: translateX(2px);
 }
 
 /* CONTENIDO PRINCIPAL */
 .contenido {
     margin-left: 230px;
-    padding: 35px;
+    padding: 38px;
 }
 
 section {
-    background-color: white;
-    padding: 30px;
+    background: var(--blanco);
+    padding: 32px;
     margin-bottom: 30px;
-    border-radius: 12px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    border: 1px solid rgba(220, 229, 239, 0.75);
+    border-radius: 15px;
+    box-shadow: var(--sombra-suave);
     scroll-margin-top: 20px;
 }
 
 section h2 {
-    color: #23476e;
-    margin-bottom: 20px;
-    border-bottom: 2px solid #dce5ef;
-    padding-bottom: 10px;
+    color: var(--azul-titulo);
+    margin-bottom: 22px;
+    border-bottom: 2px solid var(--azul-borde);
+    padding-bottom: 12px;
+    font-size: 27px;
 }
 
 section h3 {
-    margin: 15px 0 10px;
+    color: var(--azul-titulo);
+    margin: 17px 0 10px;
 }
 
 /* TARJETAS DE EVIDENCIAS */
 .contenedor-evidencias {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 22px;
+    gap: 24px;
+    align-items: stretch;
 }
 
 .tarjeta {
-    background-color: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: var(--gris-tarjeta);
     border: 1px solid #e0e6ed;
-    border-radius: 10px;
+    border-radius: 12px;
     padding: 18px;
-    transition: 0.3s;
+    box-shadow: 0 2px 7px rgba(23, 44, 70, 0.035);
+    transition: transform 0.28s ease,
+                box-shadow 0.28s ease,
+                border-color 0.28s ease;
 }
 
 .tarjeta:hover {
     transform: translateY(-5px);
-    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    border-color: #c5d5e6;
+    box-shadow: var(--sombra-elevada);
 }
 
+/* IMÁGENES DE LAS TARJETAS */
 .tarjeta img {
+    display: block;
     width: 100%;
-    height: 150px;
+    height: 170px;
     object-fit: cover;
-    border-radius: 8px;
-    background-color: #dce5ef;
+    object-position: center;
+    border-radius: 9px;
+    margin-bottom: 12px;
+    background: var(--azul-borde);
+}
+
+/* TÍTULOS / ENLACES DE LAS PRÁCTICAS */
+.tarjeta h3 {
+    margin: 5px 0 10px;
+    line-height: 1.4;
 }
 
 .tarjeta h3 a {
-    color: #23476e;
+    display: inline-block;
+    color: var(--azul-titulo);
     text-decoration: none;
+    font-size: 19px;
+    font-weight: 700;
+    padding: 7px 10px;
+    margin-left: -10px;
+    border-radius: 8px;
+    transition: color 0.25s ease,
+                background-color 0.25s ease,
+                transform 0.25s ease;
 }
 
 .tarjeta h3 a:hover {
-    color: #4285c5;
-    text-decoration: underline;
+    background-color: var(--azul-marino);
+    color: var(--blanco);
+    transform: translateX(3px);
 }
 
 .tarjeta p {
@@ -142,37 +207,67 @@ section h3 {
     margin-top: 8px;
 }
 
+.tarjeta p:first-of-type {
+    color: #526579;
+    font-weight: 600;
+}
+
 /* PIE DE PÁGINA */
 footer {
-    background-color: #172c46;
-    color: white;
+    background: var(--azul-marino);
+    color: var(--blanco);
     text-align: center;
     padding: 25px;
     margin-left: 230px;
 }
 
+footer p + p {
+    margin-top: 4px;
+    color: #dce5ef;
+}
+
+/* ACCESIBILIDAD: INDICADOR DE TECLADO */
+a:focus-visible {
+    outline: 3px solid var(--azul-acento);
+    outline-offset: 3px;
+}
+
 /* DISEÑO RESPONSIVE */
 @media (max-width: 768px) {
-
     .menu-lateral {
         position: relative;
         width: 100%;
         height: auto;
+        padding: 18px 14px;
+    }
+
+    .menu-lateral h2 {
+        margin-bottom: 12px;
     }
 
     .menu-lateral ul {
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
+        gap: 4px;
     }
 
     .menu-lateral li {
-        margin: 3px;
+        margin: 2px;
+    }
+
+    .menu-lateral a {
+        padding: 9px 11px;
     }
 
     .contenido {
         margin-left: 0;
-        padding: 15px;
+        padding: 18px;
+    }
+
+    section {
+        padding: 22px;
+        border-radius: 12px;
     }
 
     footer {
@@ -180,38 +275,51 @@ footer {
     }
 
     .portada h1 {
-        font-size: 28px;
+        font-size: 29px;
+    }
+
+    .portada h2 {
+        font-size: 20px;
+    }
+
+    .contenedor-evidencias {
+        gap: 17px;
     }
 }
 
+@media (max-width: 480px) {
+    header {
+        padding: 35px 16px;
+    }
 
-/* ESTILO DE LOS ENLACES DE LAS PRÁCTICAS */
+    .contenido {
+        padding: 12px;
+    }
 
-.tarjeta h3 a {
-    display: inline-block;
-    color: #24476b;
-    text-decoration: none;
-    font-size: 19px;
-    font-weight: bold;
-    padding: 8px 12px;
-    border-radius: 8px;
-    transition: all 0.3s ease;
+    section {
+        padding: 18px;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+
+    .contenedor-evidencias {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta img {
+        height: 185px;
+    }
 }
 
-/* EFECTO AL PASAR EL CURSOR */
-
-.tarjeta h3 a:hover {
-    background-color: #24476b;
-    color: white;
-    transform: translateX(5px);
-}
-
-/* IMÁGENES DE LAS TARJETAS */
-
-.tarjeta img {
-    width: 100%;
-    height: 170px;
-    object-fit: cover;
-    border-radius: 8px;
-    margin-bottom: 10px;
+/* RESPETA LA PREFERENCIA DE MOVIMIENTO DEL USUARIO */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
 }
