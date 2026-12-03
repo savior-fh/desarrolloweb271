@@ -398,3 +398,10 @@ a:focus-visible {
         grid-column: auto;
     }
 }
+
+/* Justificar texto de las secciones */
+#perfil p,
+#conclusion p {
+    text-align: justify;
+    line-height: 1.7;
+}
