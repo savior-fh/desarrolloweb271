@@ -183,3 +183,35 @@ footer {
         font-size: 28px;
     }
 }
+
+
+/* ESTILO DE LOS ENLACES DE LAS PRÁCTICAS */
+
+.tarjeta h3 a {
+    display: inline-block;
+    color: #24476b;
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+/* EFECTO AL PASAR EL CURSOR */
+
+.tarjeta h3 a:hover {
+    background-color: #24476b;
+    color: white;
+    transform: translateX(5px);
+}
+
+/* IMÁGENES DE LAS TARJETAS */
+
+.tarjeta img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
