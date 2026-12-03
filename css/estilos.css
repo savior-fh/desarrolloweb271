@@ -375,3 +375,26 @@ a:focus-visible {
         animation-duration: 0.01ms !important;
     }
 }
+
+/* PROYECTO DEL PRIMER PARCIAL EN FORMATO HORIZONTAL */
+.tarjeta-proyecto {
+    grid-column: span 2;
+}
+
+.tarjeta-proyecto > a:first-child {
+    width: 100%;
+}
+
+.tarjeta-proyecto img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    background: #e8f0f9;
+}
+
+/* Adaptación para dispositivos pequeños */
+@media (max-width: 768px) {
+    .tarjeta-proyecto {
+        grid-column: auto;
+    }
+}
