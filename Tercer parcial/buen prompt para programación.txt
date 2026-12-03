@@ -1,0 +1,31 @@
+Actúa como un desarrollador web especializado en HTML, CSS y JavaScript.
+
+Contexto: Estoy creando una página web para una cafetería con 4 bebidas como minimo.
+
+Objetivo: Crear una sección de productos con cuatro artículos: Capuchino, Moka, Americano y Chocolate.
+
+Tecnologías: Utiliza únicamente HTML, CSS y JavaScript puro, sin frameworks ni librerías.
+
+Requisitos:
+
+- Mostrar los cuatro productos con su nombre y precio.
+
+- Incluir un botón llamado "Totales".
+
+- Al hacer clic, mostrar el importe total de los cuatro productos.
+
+- El resultado debe mostrarse en un elemento HTML identificado mediante id.
+
+Restricciones:
+
+- No utilizar arrow functions.
+
+- Utilizar variables, arreglos, objetos y funciones sencillas.
+
+- No utilizar código que todavía no pueda comprender un estudiante principiante.
+
+Formato:
+
+- Usar etiquetas semánticas
+
+- Pie de pagina pon mi nombre y ChatGPT para que vea que la hicimos la IA y Yo
