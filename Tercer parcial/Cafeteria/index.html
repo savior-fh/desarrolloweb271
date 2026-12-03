@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería - Nuestras bebidas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Cafetería Aroma</h1>
+        <p>Un momento para disfrutar</p>
+    </header>
+
+    <main>
+        <section class="introduccion" aria-labelledby="titulo-productos">
+            <h2 id="titulo-productos">Nuestras bebidas</h2>
+            <p>Elige tus bebidas favoritas y consulta el importe total.</p>
+        </section>
+
+        <section class="productos" aria-label="Lista de bebidas">
+            <article class="producto">
+                <div class="icono" aria-hidden="true">☕</div>
+                <h3>Capuchino</h3>
+                <p class="precio">$55.00</p>
+            </article>
+
+            <article class="producto">
+                <div class="icono" aria-hidden="true">🍫</div>
+                <h3>Moka</h3>
+                <p class="precio">$60.00</p>
+            </article>
+
+            <article class="producto">
+                <div class="icono" aria-hidden="true">☕</div>
+                <h3>Americano</h3>
+                <p class="precio">$35.00</p>
+            </article>
+
+            <article class="producto">
+                <div class="icono" aria-hidden="true">🥛</div>
+                <h3>Chocolate</h3>
+                <p class="precio">$45.00</p>
+            </article>
+        </section>
+
+        <section class="totales" aria-labelledby="titulo-totales">
+            <h2 id="titulo-totales">Total de productos</h2>
+            <button type="button" onclick="calcularTotal()">Totales</button>
+            <p id="resultado" role="status" aria-live="polite">Presiona el botón para conocer el importe total.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Elaborado por Salvador Fuentes y ChatGPT</p>
+        <p>© 2026 Cafetería Aroma</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    color: #333;
+}
+
+header {
+    background-color: #173b67;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background-color: #24558a;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+main {
+    padding: 25px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    color: #173b67;
+    margin-bottom: 20px;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.producto {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 8px #ccc;
+}
+
+.producto img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+}
+
+.producto h3 {
+    margin: 12px;
+}
+
+.producto p {
+    margin: 10px;
+}
+
+button {
+    background-color: #24558a;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #173b67;
+}
+
+#carrito {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.item-carrito {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+#total {
+    margin-top: 20px;
+    color: #173b67;
+}
+
+footer {
+    background-color: #173b67;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
